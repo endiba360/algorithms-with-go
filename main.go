@@ -4,7 +4,8 @@ import (
 	"fmt"
 
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/num_in_list"
-	solutions "github.com/endiba360/algorithmswithgo/solutions/sum"
+	// solutions "github.com/endiba360/algorithmswithgo/solutions/sum"
+	solutions "github.com/endiba360/algorithmswithgo/solutions/reverse"
 )
 
 func main() {
@@ -23,11 +24,16 @@ func main() {
 	// fmt.Println("----------------------------")
 
 	// Sum all numbers in a list
-	solutions.Sum([]int{1, 2, 3, 4, 5}) // 15
-	solutions.Sum([]int{3,3}) // 6
-	solutions.Sum([]int{3,5,3,5,3}) // 19
-	solutions.Sum([]int{4,2,22,-10,8}) // 26
-	solutions.Sum(nil) // 0
-	solutions.Sum([]int{}) // 0
+	// solutions.Sum([]int{1, 2, 3, 4, 5}) // 15
+	// solutions.Sum([]int{3,3}) // 6
+	// solutions.Sum([]int{3,5,3,5,3}) // 19
+	// solutions.Sum([]int{4,2,22,-10,8}) // 26
+	// solutions.Sum(nil) // 0
+	// solutions.Sum([]int{}) // 0
+
+	// Reverse a string
+	solutions.Reverse("otto")               // otto
+	solutions.Reverse("anita lava la tina") // anita lava la tina
+	solutions.Reverse("cat")                // tac
 	fmt.Println("----------------------------")
 }
