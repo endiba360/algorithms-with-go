@@ -5,7 +5,8 @@ import (
 
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/num_in_list"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/sum"
-	solutions "github.com/endiba360/algorithmswithgo/solutions/reverse"
+	// solutions "github.com/endiba360/algorithmswithgo/solutions/reverse"
+	solutions "github.com/endiba360/algorithmswithgo/solutions/fizz_buzz"
 )
 
 func main() {
@@ -32,8 +33,13 @@ func main() {
 	// solutions.Sum([]int{}) // 0
 
 	// Reverse a string
-	solutions.Reverse("otto")               // otto
-	solutions.Reverse("anita lava la tina") // anita lava la tina
-	solutions.Reverse("cat")                // tac
+	// solutions.Reverse("otto")               // otto
+	// solutions.Reverse("anita lava la tina") // anita lava la tina
+	// solutions.Reverse("cat")                // tac
+
+	// FizzBuzz
+	solutions.FizzBuzz(5)
+	solutions.FizzBuzz(10)
+	solutions.FizzBuzz(15)
 	fmt.Println("----------------------------")
 }
