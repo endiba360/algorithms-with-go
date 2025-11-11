@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	solutions "github.com/endiba360/algorithmswithgo/solutions/dec_to_base.go"
+	solutions "github.com/endiba360/algorithmswithgo/solutions/dec_to_base"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/num_in_list"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/sum"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/reverse"
