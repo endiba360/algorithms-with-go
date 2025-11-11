@@ -3,10 +3,11 @@ package main
 import (
 	"fmt"
 
+	solutions "github.com/endiba360/algorithmswithgo/solutions/dec_to_base.go"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/num_in_list"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/sum"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/reverse"
-	solutions "github.com/endiba360/algorithmswithgo/solutions/fizz_buzz"
+	// solutions "github.com/endiba360/algorithmswithgo/solutions/fizz_buzz"
 )
 
 func main() {
@@ -38,8 +39,13 @@ func main() {
 	// solutions.Reverse("cat")                // tac
 
 	// FizzBuzz
-	solutions.FizzBuzz(5)
-	solutions.FizzBuzz(10)
-	solutions.FizzBuzz(15)
+	// solutions.FizzBuzz(5)
+	// solutions.FizzBuzz(10)
+	// solutions.FizzBuzz(15)
+
+	// Decimal to another base
+	fmt.Println(solutions.DecToBase(10, 2))
+	fmt.Println(solutions.DecToBase(22, 8))
+	fmt.Println(solutions.DecToBase(255, 16))
 	fmt.Println("----------------------------")
 }
