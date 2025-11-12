@@ -3,7 +3,8 @@ package main
 import (
 	"fmt"
 
-	solutions "github.com/endiba360/algorithmswithgo/solutions/dec_to_base"
+	solutions "github.com/endiba360/algorithmswithgo/solutions/base_to_dec"
+	// solutions "github.com/endiba360/algorithmswithgo/solutions/dec_to_base"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/num_in_list"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/sum"
 	// solutions "github.com/endiba360/algorithmswithgo/solutions/reverse"
@@ -44,8 +45,14 @@ func main() {
 	// solutions.FizzBuzz(15)
 
 	// Decimal to another base
-	fmt.Println(solutions.DecToBase(10, 2))
-	fmt.Println(solutions.DecToBase(22, 8))
-	fmt.Println(solutions.DecToBase(255, 16))
+	// fmt.Println(solutions.DecToBase(10, 2))
+	// fmt.Println(solutions.DecToBase(22, 8))
+	// fmt.Println(solutions.DecToBase(255, 16))
+
+	// Another base to decimal
+	fmt.Println(solutions.BaseToDecimal("FF", 16))
+	fmt.Println(solutions.BaseToDecimal("1110", 2))
+	fmt.Println(solutions.BaseToDecimal("E", 16))
+	fmt.Println(solutions.BaseToDecimal("14", 8))
 	fmt.Println("----------------------------")
 }
